@@ -1,0 +1,492 @@
+[
+  {
+    "id": "cls-8885d2db-073f-471c-8064-062054dae101",
+    "documentId": "8885d2db-073f-471c-8064-062054dae101",
+    "documentType": "INVOICE",
+    "confidence": 0.8624508637992618,
+    "alternativeTypes": [
+      {
+        "type": "CONTRACT",
+        "confidence": 0.7968386748607835
+      },
+      {
+        "type": "RECEIPT",
+        "confidence": 0.6835284770923176
+      }
+    ],
+    "classifiedAt": "2026-01-28T09:02:54.234Z",
+    "processingTimeMs": 1049,
+    "metadata": {
+      "modelVersion": "v1.0.0-simulated",
+      "features": [
+        "filename_analysis",
+        "content_structure"
+      ]
+    }
+  },
+  {
+    "id": "cls-c8476aeb-3f8e-4fc7-9a3e-910f7990fa5a",
+    "documentId": "c8476aeb-3f8e-4fc7-9a3e-910f7990fa5a",
+    "documentType": "CONTRACT",
+    "confidence": 0.6153282211325354,
+    "alternativeTypes": [
+      {
+        "type": "INVOICE",
+        "confidence": 0.6213210870676171
+      },
+      {
+        "type": "RECEIPT",
+        "confidence": 0.5740128925191299
+      }
+    ],
+    "classifiedAt": "2026-01-28T10:10:39.815Z",
+    "processingTimeMs": 2178,
+    "metadata": {
+      "modelVersion": "v1.0.0-simulated",
+      "features": [
+        "filename_analysis",
+        "content_structure"
+      ]
+    }
+  },
+  {
+    "id": "cls-ea9c60d1-30a5-4d02-b732-19b668e7cb07",
+    "documentId": "ea9c60d1-30a5-4d02-b732-19b668e7cb07",
+    "documentType": "RECEIPT",
+    "confidence": 0.7341855211684357,
+    "alternativeTypes": [
+      {
+        "type": "CONTRACT",
+        "confidence": 0.6284606040066203
+      },
+      {
+        "type": "INVOICE",
+        "confidence": 0.5117771072480921
+      }
+    ],
+    "classifiedAt": "2026-01-28T10:37:31.081Z",
+    "processingTimeMs": 1562,
+    "metadata": {
+      "modelVersion": "v1.0.0-simulated",
+      "features": [
+        "filename_analysis",
+        "content_structure"
+      ]
+    }
+  },
+  {
+    "id": "cls-1a7d7c8c-9ab9-4900-93ab-09763e776f48",
+    "documentId": "1a7d7c8c-9ab9-4900-93ab-09763e776f48",
+    "documentType": "INVOICE",
+    "confidence": 0.7198494636933843,
+    "alternativeTypes": [
+      {
+        "type": "RECEIPT",
+        "confidence": 0.7090376239281252
+      },
+      {
+        "type": "CONTRACT",
+        "confidence": 0.464520440821758
+      }
+    ],
+    "classifiedAt": "2026-01-28T10:42:47.090Z",
+    "processingTimeMs": 1303,
+    "metadata": {
+      "modelVersion": "v1.0.0-simulated",
+      "features": [
+        "filename_analysis",
+        "content_structure"
+      ]
+    }
+  },
+  {
+    "id": "cls-7eb85f6b-b9f9-4308-93b9-67ae71540a0c",
+    "documentId": "7eb85f6b-b9f9-4308-93b9-67ae71540a0c",
+    "documentType": "INVOICE",
+    "confidence": 0.7794302708522741,
+    "alternativeTypes": [
+      {
+        "type": "RECEIPT",
+        "confidence": 0.7684829505126176
+      },
+      {
+        "type": "CONTRACT",
+        "confidence": 0.6686395177662157
+      }
+    ],
+    "classifiedAt": "2026-01-28T10:52:44.883Z",
+    "processingTimeMs": 2122,
+    "metadata": {
+      "modelVersion": "v1.0.0-simulated",
+      "features": [
+        "filename_analysis",
+        "content_structure"
+      ]
+    }
+  },
+  {
+    "id": "cls-3d7ea0ee-e5aa-4ecc-a22e-c1162e6bd10c",
+    "documentId": "3d7ea0ee-e5aa-4ecc-a22e-c1162e6bd10c",
+    "documentType": "INVOICE",
+    "confidence": 0.8653778174112594,
+    "alternativeTypes": [
+      {
+        "type": "CONTRACT",
+        "confidence": 0.65211791425826
+      },
+      {
+        "type": "RECEIPT",
+        "confidence": 0.42655534517213356
+      }
+    ],
+    "classifiedAt": "2026-01-28T10:55:03.972Z",
+    "processingTimeMs": 2354,
+    "metadata": {
+      "modelVersion": "v1.0.0-simulated",
+      "features": [
+        "filename_analysis",
+        "content_structure"
+      ]
+    }
+  },
+  {
+    "id": "cls-3233b5e8-76f3-4bb1-a4a8-5793b4206a05",
+    "documentId": "3233b5e8-76f3-4bb1-a4a8-5793b4206a05",
+    "documentType": "RESUME",
+    "confidence": 0.6212277425542782,
+    "alternativeTypes": [
+      {
+        "type": "RECEIPT",
+        "confidence": 0.6288224774285929
+      },
+      {
+        "type": "REPORT",
+        "confidence": 0.5306056808384927
+      }
+    ],
+    "classifiedAt": "2026-01-28T11:11:41.420Z",
+    "processingTimeMs": 1120,
+    "metadata": {
+      "modelVersion": "v1.0.0-simulated",
+      "features": [
+        "filename_analysis",
+        "content_structure"
+      ]
+    }
+  },
+  {
+    "id": "cls-156d56a0-3e12-47b2-8c09-cfb518a92e25",
+    "documentId": "156d56a0-3e12-47b2-8c09-cfb518a92e25",
+    "documentType": "INVOICE",
+    "confidence": 0.6060760394264245,
+    "alternativeTypes": [
+      {
+        "type": "RECEIPT",
+        "confidence": 0.6956659852540179
+      },
+      {
+        "type": "CONTRACT",
+        "confidence": 0.5584273523630254
+      }
+    ],
+    "classifiedAt": "2026-01-28T11:21:27.877Z",
+    "processingTimeMs": 1677,
+    "metadata": {
+      "modelVersion": "v1.0.0-simulated",
+      "features": [
+        "filename_analysis",
+        "content_structure"
+      ]
+    }
+  },
+  {
+    "id": "cls-d0d95ef9-5b5a-4c09-bef1-aa049d4e8e6f",
+    "documentId": "d0d95ef9-5b5a-4c09-bef1-aa049d4e8e6f",
+    "documentType": "CONTRACT",
+    "confidence": 0.8368710459274579,
+    "alternativeTypes": [
+      {
+        "type": "RECEIPT",
+        "confidence": 0.7940068783743146
+      },
+      {
+        "type": "REPORT",
+        "confidence": 0.733520894138016
+      }
+    ],
+    "classifiedAt": "2026-01-29T13:39:30.466Z",
+    "processingTimeMs": 2244,
+    "metadata": {
+      "modelVersion": "v1.0.0-simulated",
+      "features": [
+        "filename_analysis",
+        "content_structure"
+      ]
+    }
+  },
+  {
+    "id": "cls-551f40cd-1f97-4cfe-8981-b2f4c309fd14",
+    "documentId": "551f40cd-1f97-4cfe-8981-b2f4c309fd14",
+    "documentType": "RECEIPT",
+    "confidence": 0.8905009306110108,
+    "alternativeTypes": [
+      {
+        "type": "REPORT",
+        "confidence": 0.7099264116397507
+      },
+      {
+        "type": "CONTRACT",
+        "confidence": 0.7046509519992066
+      }
+    ],
+    "classifiedAt": "2026-02-05T07:23:32.387Z",
+    "processingTimeMs": 1387,
+    "metadata": {
+      "modelVersion": "v1.0.0-simulated",
+      "features": [
+        "filename_analysis",
+        "content_structure"
+      ]
+    }
+  },
+  {
+    "id": "cls-3f55a3eb-0721-4f55-aa80-f7456a76562f",
+    "documentId": "3f55a3eb-0721-4f55-aa80-f7456a76562f",
+    "documentType": "RESUME",
+    "confidence": 0.7482428405435199,
+    "alternativeTypes": [
+      {
+        "type": "INVOICE",
+        "confidence": 0.7414741057720613
+      },
+      {
+        "type": "REPORT",
+        "confidence": 0.6856854085569712
+      }
+    ],
+    "classifiedAt": "2026-02-09T11:56:32.475Z",
+    "processingTimeMs": 472,
+    "metadata": {
+      "modelVersion": "v1.0.0-fallback",
+      "features": [
+        "filename_analysis"
+      ]
+    }
+  },
+  {
+    "id": "cls-5b0c53c9-5c91-429c-b143-7b1ce736afe7",
+    "documentId": "5b0c53c9-5c91-429c-b143-7b1ce736afe7",
+    "documentType": "CONTRACT",
+    "confidence": 0.6615219410650842,
+    "alternativeTypes": [
+      {
+        "type": "RESUME",
+        "confidence": 0.7525246741206469
+      },
+      {
+        "type": "REPORT",
+        "confidence": 0.6760763876434996
+      }
+    ],
+    "classifiedAt": "2026-02-09T12:02:13.781Z",
+    "processingTimeMs": 703,
+    "metadata": {
+      "modelVersion": "v1.0.0-fallback",
+      "features": [
+        "filename_analysis"
+      ]
+    }
+  },
+  {
+    "id": "cls-5c6d6a03-de51-41e3-8aa7-45a838fdde7c",
+    "documentId": "5c6d6a03-de51-41e3-8aa7-45a838fdde7c",
+    "documentType": "REPORT",
+    "confidence": 0.6611695353194333,
+    "alternativeTypes": [
+      {
+        "type": "CONTRACT",
+        "confidence": 0.7276303921815269
+      },
+      {
+        "type": "INVOICE",
+        "confidence": 0.6873197740796753
+      }
+    ],
+    "classifiedAt": "2026-02-09T12:34:03.309Z",
+    "processingTimeMs": 798,
+    "metadata": {
+      "modelVersion": "v1.0.0-fallback",
+      "features": [
+        "filename_analysis"
+      ]
+    }
+  },
+  {
+    "id": "cls-e00688b7-259d-4aa2-8257-b06dcd7148c9",
+    "documentId": "e00688b7-259d-4aa2-8257-b06dcd7148c9",
+    "documentType": "REPORT",
+    "confidence": 0.6800165324408607,
+    "alternativeTypes": [
+      {
+        "type": "RECEIPT",
+        "confidence": 0.7764874152079924
+      },
+      {
+        "type": "RESUME",
+        "confidence": 0.6908850566513354
+      }
+    ],
+    "classifiedAt": "2026-02-09T12:34:49.826Z",
+    "processingTimeMs": 902,
+    "metadata": {
+      "modelVersion": "v1.0.0-fallback",
+      "features": [
+        "filename_analysis"
+      ]
+    }
+  },
+  {
+    "id": "cls-b3d351b8-13da-4eb4-a8b8-bd2a3806f41d",
+    "documentId": "b3d351b8-13da-4eb4-a8b8-bd2a3806f41d",
+    "documentType": "RESUME",
+    "confidence": 0.7723478666738065,
+    "alternativeTypes": [
+      {
+        "type": "CONTRACT",
+        "confidence": 0.7875414018587563
+      },
+      {
+        "type": "RECEIPT",
+        "confidence": 0.5815090964918148
+      }
+    ],
+    "classifiedAt": "2026-02-09T12:36:57.125Z",
+    "processingTimeMs": 793,
+    "metadata": {
+      "modelVersion": "v1.0.0-fallback",
+      "features": [
+        "filename_analysis"
+      ]
+    }
+  },
+  {
+    "id": "cls-55d660e6-fa57-4acc-b1fd-41c74050e48c",
+    "documentId": "55d660e6-fa57-4acc-b1fd-41c74050e48c",
+    "documentType": "INVOICE",
+    "confidence": 0.7055943192533344,
+    "alternativeTypes": [
+      {
+        "type": "REPORT",
+        "confidence": 0.7561940844580792
+      },
+      {
+        "type": "CONTRACT",
+        "confidence": 0.6926236524238711
+      }
+    ],
+    "classifiedAt": "2026-02-09T12:56:40.399Z",
+    "processingTimeMs": 786,
+    "metadata": {
+      "modelVersion": "v1.0.0-fallback",
+      "features": [
+        "filename_analysis"
+      ]
+    }
+  },
+  {
+    "id": "cls-23fc51e6-1481-41a3-94b8-3e080e23868a",
+    "documentId": "23fc51e6-1481-41a3-94b8-3e080e23868a",
+    "documentType": "RECEIPT",
+    "confidence": 0.6612060904384347,
+    "alternativeTypes": [
+      {
+        "type": "CONTRACT",
+        "confidence": 0.7100352064390761
+      },
+      {
+        "type": "INVOICE",
+        "confidence": 0.5906386915690721
+      }
+    ],
+    "classifiedAt": "2026-02-09T12:57:43.392Z",
+    "processingTimeMs": 824,
+    "metadata": {
+      "modelVersion": "v1.0.0-fallback",
+      "features": [
+        "filename_analysis"
+      ]
+    }
+  },
+  {
+    "id": "cls-c4f13b87-a759-40ee-98cb-04986362e4eb",
+    "documentId": "c4f13b87-a759-40ee-98cb-04986362e4eb",
+    "documentType": "INVOICE",
+    "confidence": 0.7198910664430547,
+    "alternativeTypes": [
+      {
+        "type": "RECEIPT",
+        "confidence": 0.721177698688227
+      },
+      {
+        "type": "RESUME",
+        "confidence": 0.7162868090353542
+      }
+    ],
+    "classifiedAt": "2026-02-09T12:58:04.699Z",
+    "processingTimeMs": 661,
+    "metadata": {
+      "modelVersion": "v1.0.0-fallback",
+      "features": [
+        "filename_analysis"
+      ]
+    }
+  },
+  {
+    "id": "cls-a886d671-9de2-498e-a9ea-438fc41a6429",
+    "documentId": "a886d671-9de2-498e-a9ea-438fc41a6429",
+    "documentType": "INVOICE",
+    "confidence": 0.7250854587285902,
+    "alternativeTypes": [
+      {
+        "type": "REPORT",
+        "confidence": 0.7627671437407364
+      },
+      {
+        "type": "RECEIPT",
+        "confidence": 0.6256196337507063
+      }
+    ],
+    "classifiedAt": "2026-02-09T13:27:12.995Z",
+    "processingTimeMs": 593,
+    "metadata": {
+      "modelVersion": "v1.0.0-fallback",
+      "features": [
+        "filename_analysis"
+      ]
+    }
+  },
+  {
+    "id": "cls-c78bef9d-4803-496d-b7d8-8d202157e20f",
+    "documentId": "c78bef9d-4803-496d-b7d8-8d202157e20f",
+    "documentType": "RESUME",
+    "confidence": 0.7028404558002039,
+    "alternativeTypes": [
+      {
+        "type": "REPORT",
+        "confidence": 0.7401500020289805
+      },
+      {
+        "type": "INVOICE",
+        "confidence": 0.578625703047275
+      }
+    ],
+    "classifiedAt": "2026-02-09T13:44:01.455Z",
+    "processingTimeMs": 577,
+    "metadata": {
+      "modelVersion": "v1.0.0-fallback",
+      "features": [
+        "filename_analysis"
+      ]
+    }
+  }
+]

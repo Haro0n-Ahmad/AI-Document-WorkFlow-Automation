@@ -1,0 +1,764 @@
+[
+  {
+    "id": "val-1a7d7c8c-9ab9-4900-93ab-09763e776f48",
+    "documentId": "1a7d7c8c-9ab9-4900-93ab-09763e776f48",
+    "isValid": true,
+    "requiresHumanReview": true,
+    "confidenceThreshold": 0.85,
+    "issues": [
+      {
+        "field": "invoiceNumber",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "vendorName",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "vendorAddress",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "taxAmount",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "lineItems[0].description",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "lineItems[0].quantity",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "lineItems[0].amount",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "lineItems[1].quantity",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "lineItems[1].amount",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      }
+    ],
+    "validatedAt": "2026-01-28T10:42:50.435Z",
+    "metadata": {
+      "rulesApplied": [
+        "confidence_threshold",
+        "positive_amount",
+        "date_validation",
+        "required_field"
+      ]
+    }
+  },
+  {
+    "id": "val-7eb85f6b-b9f9-4308-93b9-67ae71540a0c",
+    "documentId": "7eb85f6b-b9f9-4308-93b9-67ae71540a0c",
+    "isValid": true,
+    "requiresHumanReview": true,
+    "confidenceThreshold": 0.85,
+    "issues": [
+      {
+        "field": "invoiceDate",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "dueDate",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "vendorAddress",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "taxAmount",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "lineItems[0].description",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "lineItems[0].quantity",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "lineItems[0].amount",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "lineItems[1].description",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "lineItems[1].quantity",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "lineItems[1].amount",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      }
+    ],
+    "validatedAt": "2026-01-28T10:52:47.026Z",
+    "metadata": {
+      "rulesApplied": [
+        "confidence_threshold",
+        "positive_amount",
+        "date_validation",
+        "required_field"
+      ]
+    }
+  },
+  {
+    "id": "val-3d7ea0ee-e5aa-4ecc-a22e-c1162e6bd10c",
+    "documentId": "3d7ea0ee-e5aa-4ecc-a22e-c1162e6bd10c",
+    "isValid": true,
+    "requiresHumanReview": true,
+    "confidenceThreshold": 0.85,
+    "issues": [
+      {
+        "field": "invoiceNumber",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "dueDate",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "vendorAddress",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "taxAmount",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "currency",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "lineItems[0].description",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "lineItems[0].quantity",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "lineItems[1].description",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "lineItems[1].quantity",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "lineItems[1].unitPrice",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "lineItems[1].amount",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      }
+    ],
+    "validatedAt": "2026-01-28T10:55:05.762Z",
+    "metadata": {
+      "rulesApplied": [
+        "confidence_threshold",
+        "positive_amount",
+        "date_validation",
+        "required_field"
+      ]
+    }
+  },
+  {
+    "id": "val-3233b5e8-76f3-4bb1-a4a8-5793b4206a05",
+    "documentId": "3233b5e8-76f3-4bb1-a4a8-5793b4206a05",
+    "isValid": true,
+    "requiresHumanReview": true,
+    "confidenceThreshold": 0.85,
+    "issues": [
+      {
+        "field": "candidateInfo.email",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "candidateInfo.address",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "education[0].institution",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "workExperience[1].description",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "skills[1].name",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      }
+    ],
+    "validatedAt": "2026-01-28T11:11:45.145Z",
+    "metadata": {
+      "rulesApplied": [
+        "confidence_threshold",
+        "positive_amount",
+        "date_validation",
+        "required_field"
+      ]
+    }
+  },
+  {
+    "id": "val-156d56a0-3e12-47b2-8c09-cfb518a92e25",
+    "documentId": "156d56a0-3e12-47b2-8c09-cfb518a92e25",
+    "isValid": true,
+    "requiresHumanReview": true,
+    "confidenceThreshold": 0.85,
+    "issues": [
+      {
+        "field": "vendorAddress",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "totalAmount",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "lineItems[0].description",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "lineItems[0].amount",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "lineItems[1].unitPrice",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      }
+    ],
+    "validatedAt": "2026-01-28T11:21:30.463Z",
+    "metadata": {
+      "rulesApplied": [
+        "confidence_threshold",
+        "positive_amount",
+        "date_validation",
+        "required_field"
+      ]
+    }
+  },
+  {
+    "id": "val-d0d95ef9-5b5a-4c09-bef1-aa049d4e8e6f",
+    "documentId": "d0d95ef9-5b5a-4c09-bef1-aa049d4e8e6f",
+    "isValid": true,
+    "requiresHumanReview": true,
+    "confidenceThreshold": 0.85,
+    "issues": [
+      {
+        "field": "contractDate",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "contractValue",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "terms",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      }
+    ],
+    "validatedAt": "2026-01-29T13:39:33.333Z",
+    "metadata": {
+      "rulesApplied": [
+        "confidence_threshold",
+        "positive_amount",
+        "date_validation",
+        "required_field"
+      ]
+    }
+  },
+  {
+    "id": "val-551f40cd-1f97-4cfe-8981-b2f4c309fd14",
+    "documentId": "551f40cd-1f97-4cfe-8981-b2f4c309fd14",
+    "isValid": true,
+    "requiresHumanReview": true,
+    "confidenceThreshold": 0.85,
+    "issues": [
+      {
+        "field": "merchantAddress",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "items[0].price",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "items[1].description",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      }
+    ],
+    "validatedAt": "2026-02-05T07:23:35.041Z",
+    "metadata": {
+      "rulesApplied": [
+        "confidence_threshold",
+        "positive_amount",
+        "date_validation",
+        "required_field"
+      ]
+    }
+  },
+  {
+    "id": "val-3f55a3eb-0721-4f55-aa80-f7456a76562f",
+    "documentId": "3f55a3eb-0721-4f55-aa80-f7456a76562f",
+    "isValid": true,
+    "requiresHumanReview": true,
+    "confidenceThreshold": 0.85,
+    "issues": [
+      {
+        "field": "education[0].degree",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      }
+    ],
+    "validatedAt": "2026-02-09T11:56:34.034Z",
+    "metadata": {
+      "rulesApplied": [
+        "confidence_threshold",
+        "positive_amount",
+        "date_validation",
+        "required_field"
+      ]
+    }
+  },
+  {
+    "id": "val-5b0c53c9-5c91-429c-b143-7b1ce736afe7",
+    "documentId": "5b0c53c9-5c91-429c-b143-7b1ce736afe7",
+    "isValid": true,
+    "requiresHumanReview": true,
+    "confidenceThreshold": 0.85,
+    "issues": [
+      {
+        "field": "expirationDate",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "partyA",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "terms",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      }
+    ],
+    "validatedAt": "2026-02-09T12:02:14.760Z",
+    "metadata": {
+      "rulesApplied": [
+        "confidence_threshold",
+        "positive_amount",
+        "date_validation",
+        "required_field"
+      ]
+    }
+  },
+  {
+    "id": "val-5c6d6a03-de51-41e3-8aa7-45a838fdde7c",
+    "documentId": "5c6d6a03-de51-41e3-8aa7-45a838fdde7c",
+    "isValid": true,
+    "requiresHumanReview": true,
+    "confidenceThreshold": 0.85,
+    "issues": [
+      {
+        "field": "date",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "findings[0].description",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "recommendations[0].priority",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      }
+    ],
+    "validatedAt": "2026-02-09T12:34:04.593Z",
+    "metadata": {
+      "rulesApplied": [
+        "confidence_threshold",
+        "positive_amount",
+        "date_validation",
+        "required_field"
+      ]
+    }
+  },
+  {
+    "id": "val-e00688b7-259d-4aa2-8257-b06dcd7148c9",
+    "documentId": "e00688b7-259d-4aa2-8257-b06dcd7148c9",
+    "isValid": true,
+    "requiresHumanReview": true,
+    "confidenceThreshold": 0.85,
+    "issues": [
+      {
+        "field": "author",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "summary",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "keyMetrics[0].metric",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "recommendations[0].item",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      }
+    ],
+    "validatedAt": "2026-02-09T12:34:51.222Z",
+    "metadata": {
+      "rulesApplied": [
+        "confidence_threshold",
+        "positive_amount",
+        "date_validation",
+        "required_field"
+      ]
+    }
+  },
+  {
+    "id": "val-b3d351b8-13da-4eb4-a8b8-bd2a3806f41d",
+    "documentId": "b3d351b8-13da-4eb4-a8b8-bd2a3806f41d",
+    "isValid": true,
+    "requiresHumanReview": true,
+    "confidenceThreshold": 0.85,
+    "issues": [
+      {
+        "field": "candidateInfo.address",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "education[0].institution",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "workExperience[0].company",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "workExperience[0].description",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      }
+    ],
+    "validatedAt": "2026-02-09T12:36:58.594Z",
+    "metadata": {
+      "rulesApplied": [
+        "confidence_threshold",
+        "positive_amount",
+        "date_validation",
+        "required_field"
+      ]
+    }
+  },
+  {
+    "id": "val-55d660e6-fa57-4acc-b1fd-41c74050e48c",
+    "documentId": "55d660e6-fa57-4acc-b1fd-41c74050e48c",
+    "isValid": true,
+    "requiresHumanReview": true,
+    "confidenceThreshold": 0.85,
+    "issues": [
+      {
+        "field": "vendorName",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "currency",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "lineItems[0].quantity",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      }
+    ],
+    "validatedAt": "2026-02-09T12:56:41.845Z",
+    "metadata": {
+      "rulesApplied": [
+        "confidence_threshold",
+        "positive_amount",
+        "date_validation",
+        "required_field"
+      ]
+    }
+  },
+  {
+    "id": "val-23fc51e6-1481-41a3-94b8-3e080e23868a",
+    "documentId": "23fc51e6-1481-41a3-94b8-3e080e23868a",
+    "isValid": true,
+    "requiresHumanReview": true,
+    "confidenceThreshold": 0.85,
+    "issues": [
+      {
+        "field": "merchantName",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "merchantAddress",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "items[0].description",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      }
+    ],
+    "validatedAt": "2026-02-09T12:57:44.577Z",
+    "metadata": {
+      "rulesApplied": [
+        "confidence_threshold",
+        "positive_amount",
+        "date_validation",
+        "required_field"
+      ]
+    }
+  },
+  {
+    "id": "val-c4f13b87-a759-40ee-98cb-04986362e4eb",
+    "documentId": "c4f13b87-a759-40ee-98cb-04986362e4eb",
+    "isValid": true,
+    "requiresHumanReview": true,
+    "confidenceThreshold": 0.85,
+    "issues": [
+      {
+        "field": "invoiceNumber",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "dueDate",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "vendorAddress",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "taxAmount",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      }
+    ],
+    "validatedAt": "2026-02-09T12:58:05.952Z",
+    "metadata": {
+      "rulesApplied": [
+        "confidence_threshold",
+        "positive_amount",
+        "date_validation",
+        "required_field"
+      ]
+    }
+  },
+  {
+    "id": "val-a886d671-9de2-498e-a9ea-438fc41a6429",
+    "documentId": "a886d671-9de2-498e-a9ea-438fc41a6429",
+    "isValid": true,
+    "requiresHumanReview": true,
+    "confidenceThreshold": 0.85,
+    "issues": [
+      {
+        "field": "invoiceNumber",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "invoiceDate",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "dueDate",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      }
+    ],
+    "validatedAt": "2026-02-09T13:27:13.996Z",
+    "metadata": {
+      "rulesApplied": [
+        "confidence_threshold",
+        "positive_amount",
+        "date_validation",
+        "required_field"
+      ]
+    }
+  },
+  {
+    "id": "val-c78bef9d-4803-496d-b7d8-8d202157e20f",
+    "documentId": "c78bef9d-4803-496d-b7d8-8d202157e20f",
+    "isValid": true,
+    "requiresHumanReview": true,
+    "confidenceThreshold": 0.85,
+    "issues": [
+      {
+        "field": "candidateInfo.address",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      },
+      {
+        "field": "workExperience[0].role",
+        "severity": "WARNING",
+        "message": "Low confidence in extracted value",
+        "rule": "confidence_threshold"
+      }
+    ],
+    "validatedAt": "2026-02-09T13:44:02.254Z",
+    "metadata": {
+      "rulesApplied": [
+        "confidence_threshold",
+        "positive_amount",
+        "date_validation",
+        "required_field"
+      ]
+    }
+  }
+]

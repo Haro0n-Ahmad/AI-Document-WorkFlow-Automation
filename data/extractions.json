@@ -1,0 +1,1814 @@
+[
+  {
+    "id": "ext-8885d2db-073f-471c-8064-062054dae101",
+    "documentId": "8885d2db-073f-471c-8064-062054dae101",
+    "documentType": "INVOICE",
+    "fields": {
+      "invoiceNumber": {
+        "value": "INV-8128",
+        "confidence": 0.7509409884187311,
+        "needsReview": true
+      },
+      "invoiceDate": {
+        "value": "2026-01-28",
+        "confidence": 0.9433773155393033,
+        "needsReview": false
+      },
+      "dueDate": {
+        "value": "2026-02-27",
+        "confidence": 0.89920007199106,
+        "needsReview": false
+      },
+      "vendorName": {
+        "value": "Acme Corporation",
+        "confidence": 0.9134748716652612,
+        "needsReview": false
+      },
+      "vendorAddress": {
+        "value": "123 Business St, City, State 12345",
+        "confidence": 0.7511368350508336,
+        "needsReview": true
+      },
+      "totalAmount": {
+        "value": 2468,
+        "confidence": 0.933940454773173,
+        "needsReview": false
+      },
+      "taxAmount": {
+        "value": 732,
+        "confidence": 0.6144746177692706,
+        "needsReview": true
+      },
+      "currency": {
+        "value": "USD",
+        "confidence": 0.9291109199224391,
+        "needsReview": false
+      },
+      "lineItems": [
+        {
+          "description": {
+            "value": "Professional Services",
+            "confidence": 0.7433501850733973,
+            "needsReview": true
+          },
+          "quantity": {
+            "value": 1,
+            "confidence": 0.5335375208158373,
+            "needsReview": true
+          },
+          "unitPrice": {
+            "value": 5000,
+            "confidence": 0.8491349194626494,
+            "needsReview": true
+          },
+          "amount": {
+            "value": 5000,
+            "confidence": 0.9472421614457021,
+            "needsReview": false
+          }
+        },
+        {
+          "description": {
+            "value": "Consulting Hours",
+            "confidence": 0.7513803674547218,
+            "needsReview": true
+          },
+          "quantity": {
+            "value": 40,
+            "confidence": 0.7608871791620996,
+            "needsReview": true
+          },
+          "unitPrice": {
+            "value": 150,
+            "confidence": 0.6541240323500976,
+            "needsReview": true
+          },
+          "amount": {
+            "value": 6000,
+            "confidence": 0.8569824572877922,
+            "needsReview": false
+          }
+        }
+      ]
+    },
+    "overallConfidence": 0.802018431136398,
+    "lowConfidenceFields": [
+      "invoiceNumber",
+      "vendorAddress",
+      "taxAmount",
+      "lineItems[0].description",
+      "lineItems[0].quantity",
+      "lineItems[0].unitPrice",
+      "lineItems[1].description",
+      "lineItems[1].quantity",
+      "lineItems[1].unitPrice"
+    ],
+    "extractedAt": "2026-01-28T09:02:58.750Z",
+    "processingTimeMs": 1937,
+    "metadata": {
+      "modelVersion": "v1.0.0-simulated",
+      "ocrEngine": "tesseract-simulated"
+    }
+  },
+  {
+    "id": "ext-c8476aeb-3f8e-4fc7-9a3e-910f7990fa5a",
+    "documentId": "c8476aeb-3f8e-4fc7-9a3e-910f7990fa5a",
+    "documentType": "CONTRACT",
+    "fields": {
+      "contractNumber": {
+        "value": "CTR-7260",
+        "confidence": 0.7523473850776735,
+        "needsReview": true
+      },
+      "contractDate": {
+        "value": "2026-01-28",
+        "confidence": 0.975128564737112,
+        "needsReview": false
+      },
+      "effectiveDate": {
+        "value": "2026-01-28",
+        "confidence": 0.9350448469946009,
+        "needsReview": false
+      },
+      "expirationDate": {
+        "value": "2027-01-28",
+        "confidence": 0.8023002681369007,
+        "needsReview": true
+      },
+      "partyA": {
+        "value": "Company A Inc.",
+        "confidence": 0.7453624368728243,
+        "needsReview": true
+      },
+      "partyB": {
+        "value": "Company B LLC",
+        "confidence": 0.9193804822542742,
+        "needsReview": false
+      },
+      "contractValue": {
+        "value": 103938,
+        "confidence": 0.7124158482897281,
+        "needsReview": true
+      },
+      "terms": {
+        "value": "Standard terms and conditions apply",
+        "confidence": 0.6683467625143362,
+        "needsReview": true
+      }
+    },
+    "overallConfidence": 0.8137908243596812,
+    "lowConfidenceFields": [
+      "contractNumber",
+      "expirationDate",
+      "partyA",
+      "contractValue",
+      "terms"
+    ],
+    "extractedAt": "2026-01-28T10:10:42.487Z",
+    "processingTimeMs": 2158,
+    "metadata": {
+      "modelVersion": "v1.0.0-simulated",
+      "ocrEngine": "tesseract-simulated"
+    }
+  },
+  {
+    "id": "ext-ea9c60d1-30a5-4d02-b732-19b668e7cb07",
+    "documentId": "ea9c60d1-30a5-4d02-b732-19b668e7cb07",
+    "documentType": "RECEIPT",
+    "fields": {
+      "receiptNumber": {
+        "value": "RCP-38479",
+        "confidence": 0.8560619795413658,
+        "needsReview": false
+      },
+      "receiptDate": {
+        "value": "2026-01-28",
+        "confidence": 0.9638445258103435,
+        "needsReview": false
+      },
+      "merchantName": {
+        "value": "Local Store",
+        "confidence": 0.9300539558258177,
+        "needsReview": false
+      },
+      "merchantAddress": {
+        "value": "456 Main St, City, State 12345",
+        "confidence": 0.6131866512063461,
+        "needsReview": true
+      },
+      "totalAmount": {
+        "value": 60,
+        "confidence": 0.7605275289103112,
+        "needsReview": true
+      },
+      "paymentMethod": {
+        "value": "Credit Card",
+        "confidence": 0.8707733754541754,
+        "needsReview": false
+      },
+      "items": [
+        {
+          "description": {
+            "value": "Product A",
+            "confidence": 0.9361921683625991,
+            "needsReview": false
+          },
+          "quantity": {
+            "value": 2,
+            "confidence": 0.9205466112226699,
+            "needsReview": false
+          },
+          "price": {
+            "value": 25.99,
+            "confidence": 0.9074252800155083,
+            "needsReview": false
+          }
+        },
+        {
+          "description": {
+            "value": "Product B",
+            "confidence": 0.7804338273034165,
+            "needsReview": true
+          },
+          "quantity": {
+            "value": 1,
+            "confidence": 0.6141673551956285,
+            "needsReview": true
+          },
+          "price": {
+            "value": 49.99,
+            "confidence": 0.6162283857657811,
+            "needsReview": true
+          }
+        }
+      ]
+    },
+    "overallConfidence": 0.8141201370511636,
+    "lowConfidenceFields": [
+      "merchantAddress",
+      "totalAmount",
+      "items[1].description",
+      "items[1].quantity",
+      "items[1].price"
+    ],
+    "extractedAt": "2026-01-28T10:37:34.472Z",
+    "processingTimeMs": 3260,
+    "metadata": {
+      "modelVersion": "v1.0.0-simulated",
+      "ocrEngine": "tesseract-simulated"
+    }
+  },
+  {
+    "id": "ext-1a7d7c8c-9ab9-4900-93ab-09763e776f48",
+    "documentId": "1a7d7c8c-9ab9-4900-93ab-09763e776f48",
+    "documentType": "INVOICE",
+    "fields": {
+      "invoiceNumber": {
+        "value": "INV-2643",
+        "confidence": 0.8183021903134204,
+        "needsReview": true
+      },
+      "invoiceDate": {
+        "value": "2026-01-28",
+        "confidence": 0.9364634338953206,
+        "needsReview": false
+      },
+      "dueDate": {
+        "value": "2026-02-27",
+        "confidence": 0.898217945467888,
+        "needsReview": false
+      },
+      "vendorName": {
+        "value": "Acme Corporation",
+        "confidence": 0.7505631880813662,
+        "needsReview": true
+      },
+      "vendorAddress": {
+        "value": "123 Business St, City, State 12345",
+        "confidence": 0.6369566739266062,
+        "needsReview": true
+      },
+      "totalAmount": {
+        "value": 10094,
+        "confidence": 0.8609666367241334,
+        "needsReview": false
+      },
+      "taxAmount": {
+        "value": 37,
+        "confidence": 0.7782541311225167,
+        "needsReview": true
+      },
+      "currency": {
+        "value": "USD",
+        "confidence": 0.877995296385248,
+        "needsReview": false
+      },
+      "lineItems": [
+        {
+          "description": {
+            "value": "Professional Services",
+            "confidence": 0.781393874159794,
+            "needsReview": true
+          },
+          "quantity": {
+            "value": 1,
+            "confidence": 0.8357816395065012,
+            "needsReview": true
+          },
+          "unitPrice": {
+            "value": 5000,
+            "confidence": 0.9460656843810228,
+            "needsReview": false
+          },
+          "amount": {
+            "value": 5000,
+            "confidence": 0.5455372448221287,
+            "needsReview": true
+          }
+        },
+        {
+          "description": {
+            "value": "Consulting Hours",
+            "confidence": 0.8694594869763936,
+            "needsReview": false
+          },
+          "quantity": {
+            "value": 40,
+            "confidence": 0.6645284375748951,
+            "needsReview": true
+          },
+          "unitPrice": {
+            "value": 150,
+            "confidence": 0.8657439633831121,
+            "needsReview": false
+          },
+          "amount": {
+            "value": 6000,
+            "confidence": 0.6632332014215898,
+            "needsReview": true
+          }
+        }
+      ]
+    },
+    "overallConfidence": 0.7955914392588711,
+    "lowConfidenceFields": [
+      "invoiceNumber",
+      "vendorName",
+      "vendorAddress",
+      "taxAmount",
+      "lineItems[0].description",
+      "lineItems[0].quantity",
+      "lineItems[0].amount",
+      "lineItems[1].quantity",
+      "lineItems[1].amount"
+    ],
+    "extractedAt": "2026-01-28T10:42:50.363Z",
+    "processingTimeMs": 1966,
+    "metadata": {
+      "modelVersion": "v1.0.0-simulated",
+      "ocrEngine": "tesseract-simulated"
+    }
+  },
+  {
+    "id": "ext-7eb85f6b-b9f9-4308-93b9-67ae71540a0c",
+    "documentId": "7eb85f6b-b9f9-4308-93b9-67ae71540a0c",
+    "documentType": "INVOICE",
+    "fields": {
+      "invoiceNumber": {
+        "value": "INV-67386",
+        "confidence": 0.9092896460736263,
+        "needsReview": false
+      },
+      "invoiceDate": {
+        "value": "2026-01-28",
+        "confidence": 0.7696871316651223,
+        "needsReview": true
+      },
+      "dueDate": {
+        "value": "2026-02-27",
+        "confidence": 0.811529426423947,
+        "needsReview": true
+      },
+      "vendorName": {
+        "value": "Acme Corporation",
+        "confidence": 0.9345730709855745,
+        "needsReview": false
+      },
+      "vendorAddress": {
+        "value": "123 Business St, City, State 12345",
+        "confidence": 0.7180485668359511,
+        "needsReview": true
+      },
+      "totalAmount": {
+        "value": 9557,
+        "confidence": 0.9263278850886558,
+        "needsReview": false
+      },
+      "taxAmount": {
+        "value": 525,
+        "confidence": 0.6213126707288558,
+        "needsReview": true
+      },
+      "currency": {
+        "value": "USD",
+        "confidence": 0.9147690641791417,
+        "needsReview": false
+      },
+      "lineItems": [
+        {
+          "description": {
+            "value": "Professional Services",
+            "confidence": 0.7260415593243105,
+            "needsReview": true
+          },
+          "quantity": {
+            "value": 1,
+            "confidence": 0.560036673341983,
+            "needsReview": true
+          },
+          "unitPrice": {
+            "value": 5000,
+            "confidence": 0.8797712334898288,
+            "needsReview": false
+          },
+          "amount": {
+            "value": 5000,
+            "confidence": 0.8436792752283772,
+            "needsReview": true
+          }
+        },
+        {
+          "description": {
+            "value": "Consulting Hours",
+            "confidence": 0.6493809956217919,
+            "needsReview": true
+          },
+          "quantity": {
+            "value": 40,
+            "confidence": 0.7752412919874103,
+            "needsReview": true
+          },
+          "unitPrice": {
+            "value": 150,
+            "confidence": 0.8969368273083101,
+            "needsReview": false
+          },
+          "amount": {
+            "value": 6000,
+            "confidence": 0.8453930266818254,
+            "needsReview": true
+          }
+        }
+      ]
+    },
+    "overallConfidence": 0.7988761465602945,
+    "lowConfidenceFields": [
+      "invoiceDate",
+      "dueDate",
+      "vendorAddress",
+      "taxAmount",
+      "lineItems[0].description",
+      "lineItems[0].quantity",
+      "lineItems[0].amount",
+      "lineItems[1].description",
+      "lineItems[1].quantity",
+      "lineItems[1].amount"
+    ],
+    "extractedAt": "2026-01-28T10:52:46.854Z",
+    "processingTimeMs": 2437,
+    "metadata": {
+      "modelVersion": "v1.0.0-simulated",
+      "ocrEngine": "tesseract-simulated"
+    }
+  },
+  {
+    "id": "ext-3d7ea0ee-e5aa-4ecc-a22e-c1162e6bd10c",
+    "documentId": "3d7ea0ee-e5aa-4ecc-a22e-c1162e6bd10c",
+    "documentType": "INVOICE",
+    "fields": {
+      "invoiceNumber": {
+        "value": "INV-62211",
+        "confidence": 0.8424611840648102,
+        "needsReview": true
+      },
+      "invoiceDate": {
+        "value": "2026-01-28",
+        "confidence": 0.9727819665878791,
+        "needsReview": false
+      },
+      "dueDate": {
+        "value": "2026-02-27",
+        "confidence": 0.6629753337095912,
+        "needsReview": true
+      },
+      "vendorName": {
+        "value": "Acme Corporation",
+        "confidence": 0.9604466404129234,
+        "needsReview": false
+      },
+      "vendorAddress": {
+        "value": "123 Business St, City, State 12345",
+        "confidence": 0.823371331358108,
+        "needsReview": true
+      },
+      "totalAmount": {
+        "value": 9665,
+        "confidence": 0.8652425389250354,
+        "needsReview": false
+      },
+      "taxAmount": {
+        "value": 421,
+        "confidence": 0.8348272814677684,
+        "needsReview": true
+      },
+      "currency": {
+        "value": "USD",
+        "confidence": 0.5908835015368996,
+        "needsReview": true
+      },
+      "lineItems": [
+        {
+          "description": {
+            "value": "Professional Services",
+            "confidence": 0.8011962990024332,
+            "needsReview": true
+          },
+          "quantity": {
+            "value": 1,
+            "confidence": 0.7798643631173602,
+            "needsReview": true
+          },
+          "unitPrice": {
+            "value": 5000,
+            "confidence": 0.9068693479547043,
+            "needsReview": false
+          },
+          "amount": {
+            "value": 5000,
+            "confidence": 0.9592504407392605,
+            "needsReview": false
+          }
+        },
+        {
+          "description": {
+            "value": "Consulting Hours",
+            "confidence": 0.6740304767959185,
+            "needsReview": true
+          },
+          "quantity": {
+            "value": 40,
+            "confidence": 0.7119174942571082,
+            "needsReview": true
+          },
+          "unitPrice": {
+            "value": 150,
+            "confidence": 0.830132042932612,
+            "needsReview": true
+          },
+          "amount": {
+            "value": 6000,
+            "confidence": 0.6180919088503758,
+            "needsReview": true
+          }
+        }
+      ]
+    },
+    "overallConfidence": 0.8021463844820492,
+    "lowConfidenceFields": [
+      "invoiceNumber",
+      "dueDate",
+      "vendorAddress",
+      "taxAmount",
+      "currency",
+      "lineItems[0].description",
+      "lineItems[0].quantity",
+      "lineItems[1].description",
+      "lineItems[1].quantity",
+      "lineItems[1].unitPrice",
+      "lineItems[1].amount"
+    ],
+    "extractedAt": "2026-01-28T10:55:05.615Z",
+    "processingTimeMs": 3437,
+    "metadata": {
+      "modelVersion": "v1.0.0-simulated",
+      "ocrEngine": "tesseract-simulated"
+    }
+  },
+  {
+    "id": "ext-3233b5e8-76f3-4bb1-a4a8-5793b4206a05",
+    "documentId": "3233b5e8-76f3-4bb1-a4a8-5793b4206a05",
+    "documentType": "RESUME",
+    "fields": {
+      "candidateInfo": {
+        "name": {
+          "value": "John Doe",
+          "confidence": 0.7794336832794696,
+          "needsReview": false
+        },
+        "email": {
+          "value": "john.doe@email.com",
+          "confidence": 0.7070357445722149,
+          "needsReview": true
+        },
+        "phone": {
+          "value": "+1 (555) 123-4567",
+          "confidence": 0.8833583129933743,
+          "needsReview": false
+        },
+        "address": {
+          "value": "123 Tech Blvd, San Francisco, CA",
+          "confidence": 0.6856623926829699,
+          "needsReview": true
+        }
+      },
+      "education": [
+        {
+          "institution": {
+            "value": "University of Technology",
+            "confidence": 0.7231685048524419,
+            "needsReview": true
+          },
+          "degree": {
+            "value": "B.S. Computer Science",
+            "confidence": 0.9322752281817946,
+            "needsReview": false
+          },
+          "year": {
+            "value": "2018",
+            "confidence": 0.9620985564853985,
+            "needsReview": false
+          }
+        }
+      ],
+      "workExperience": [
+        {
+          "company": {
+            "value": "Tech Solutions Inc.",
+            "confidence": 0.8064741589291713,
+            "needsReview": false
+          },
+          "role": {
+            "value": "Senior Developer",
+            "confidence": 0.8874121870201029,
+            "needsReview": false
+          },
+          "duration": {
+            "value": "2020 - Present",
+            "confidence": 0.9628913784898936,
+            "needsReview": false
+          },
+          "description": {
+            "value": "Led development of cloud-native applications.",
+            "confidence": 0.8319093201205834,
+            "needsReview": false
+          }
+        },
+        {
+          "company": {
+            "value": "StartUp Co",
+            "confidence": 0.8766163653579261,
+            "needsReview": false
+          },
+          "role": {
+            "value": "Junior Developer",
+            "confidence": 0.9060649536598187,
+            "needsReview": false
+          },
+          "duration": {
+            "value": "2018 - 2020",
+            "confidence": 0.9710487788265298,
+            "needsReview": false
+          },
+          "description": {
+            "value": "Maintained legacy codebases.",
+            "confidence": 0.4694921065271113,
+            "needsReview": true
+          }
+        }
+      ],
+      "skills": [
+        {
+          "name": {
+            "value": "TypeScript",
+            "confidence": 0.9466181392228421,
+            "needsReview": false
+          },
+          "proficiency": {
+            "value": "Expert",
+            "confidence": 0.9315976096719524,
+            "needsReview": false
+          }
+        },
+        {
+          "name": {
+            "value": "React",
+            "confidence": 0.7328464055679446,
+            "needsReview": true
+          },
+          "proficiency": {
+            "value": "Advanced",
+            "confidence": 0.8780869574887782,
+            "needsReview": false
+          }
+        }
+      ]
+    },
+    "overallConfidence": 0.835478462312122,
+    "lowConfidenceFields": [
+      "candidateInfo.email",
+      "candidateInfo.address",
+      "education[0].institution",
+      "workExperience[1].description",
+      "skills[1].name"
+    ],
+    "extractedAt": "2026-01-28T11:11:44.776Z",
+    "processingTimeMs": 2182,
+    "metadata": {
+      "modelVersion": "v1.0.0-simulated",
+      "ocrEngine": "tesseract-simulated"
+    }
+  },
+  {
+    "id": "ext-156d56a0-3e12-47b2-8c09-cfb518a92e25",
+    "documentId": "156d56a0-3e12-47b2-8c09-cfb518a92e25",
+    "documentType": "INVOICE",
+    "fields": {
+      "invoiceNumber": {
+        "value": "INV-3343",
+        "confidence": 0.8774494647679547,
+        "needsReview": false
+      },
+      "invoiceDate": {
+        "value": "2026-01-28",
+        "confidence": 0.9504305993768845,
+        "needsReview": false
+      },
+      "dueDate": {
+        "value": "2026-02-27",
+        "confidence": 0.8560433431958638,
+        "needsReview": false
+      },
+      "vendorName": {
+        "value": "Acme Corporation",
+        "confidence": 0.9529689240107582,
+        "needsReview": false
+      },
+      "vendorAddress": {
+        "value": "123 Business St, City, State 12345",
+        "confidence": 0.601056024134429,
+        "needsReview": true
+      },
+      "totalAmount": {
+        "value": 6973,
+        "confidence": 0.7071247537114002,
+        "needsReview": true
+      },
+      "taxAmount": {
+        "value": 910,
+        "confidence": 0.787949572456113,
+        "needsReview": false
+      },
+      "currency": {
+        "value": "USD",
+        "confidence": 0.8982551416006747,
+        "needsReview": false
+      },
+      "lineItems": [
+        {
+          "description": {
+            "value": "Professional Services",
+            "confidence": 0.7148738602392095,
+            "needsReview": true
+          },
+          "quantity": {
+            "value": 1,
+            "confidence": 0.9399550582646392,
+            "needsReview": false
+          },
+          "unitPrice": {
+            "value": 5000,
+            "confidence": 0.9184102571924282,
+            "needsReview": false
+          },
+          "amount": {
+            "value": 5000,
+            "confidence": 0.6947923072766593,
+            "needsReview": true
+          }
+        },
+        {
+          "description": {
+            "value": "Consulting Hours",
+            "confidence": 0.8313913905573259,
+            "needsReview": false
+          },
+          "quantity": {
+            "value": 40,
+            "confidence": 0.8495057483990215,
+            "needsReview": false
+          },
+          "unitPrice": {
+            "value": 150,
+            "confidence": 0.6446726783782749,
+            "needsReview": true
+          },
+          "amount": {
+            "value": 6000,
+            "confidence": 0.8460669777957024,
+            "needsReview": false
+          }
+        }
+      ]
+    },
+    "overallConfidence": 0.8169341313348337,
+    "lowConfidenceFields": [
+      "vendorAddress",
+      "totalAmount",
+      "lineItems[0].description",
+      "lineItems[0].amount",
+      "lineItems[1].unitPrice"
+    ],
+    "extractedAt": "2026-01-28T11:21:30.186Z",
+    "processingTimeMs": 3217,
+    "metadata": {
+      "modelVersion": "v1.0.0-simulated",
+      "ocrEngine": "tesseract-simulated"
+    }
+  },
+  {
+    "id": "ext-d0d95ef9-5b5a-4c09-bef1-aa049d4e8e6f",
+    "documentId": "d0d95ef9-5b5a-4c09-bef1-aa049d4e8e6f",
+    "documentType": "CONTRACT",
+    "fields": {
+      "contractNumber": {
+        "value": "CTR-50187",
+        "confidence": 0.9559273173981616,
+        "needsReview": false
+      },
+      "contractDate": {
+        "value": "2026-01-29",
+        "confidence": 0.7227479807906659,
+        "needsReview": true
+      },
+      "effectiveDate": {
+        "value": "2026-01-29",
+        "confidence": 0.8157376473498461,
+        "needsReview": false
+      },
+      "expirationDate": {
+        "value": "2027-01-29",
+        "confidence": 0.7888040548220616,
+        "needsReview": false
+      },
+      "partyA": {
+        "value": "Company A Inc.",
+        "confidence": 0.8055001642636017,
+        "needsReview": false
+      },
+      "partyB": {
+        "value": "Company B LLC",
+        "confidence": 0.9530486688952187,
+        "needsReview": false
+      },
+      "contractValue": {
+        "value": 36603,
+        "confidence": 0.7031447362881713,
+        "needsReview": true
+      },
+      "terms": {
+        "value": "Standard terms and conditions apply",
+        "confidence": 0.5975790948213158,
+        "needsReview": true
+      }
+    },
+    "overallConfidence": 0.7928112080786304,
+    "lowConfidenceFields": [
+      "contractDate",
+      "contractValue",
+      "terms"
+    ],
+    "extractedAt": "2026-01-29T13:39:32.964Z",
+    "processingTimeMs": 1774,
+    "metadata": {
+      "modelVersion": "v1.0.0-simulated",
+      "ocrEngine": "tesseract-simulated"
+    }
+  },
+  {
+    "id": "ext-551f40cd-1f97-4cfe-8981-b2f4c309fd14",
+    "documentId": "551f40cd-1f97-4cfe-8981-b2f4c309fd14",
+    "documentType": "RECEIPT",
+    "fields": {
+      "receiptNumber": {
+        "value": "RCP-67196",
+        "confidence": 0.8368092645067203,
+        "needsReview": false
+      },
+      "receiptDate": {
+        "value": "2026-02-05",
+        "confidence": 0.9265540177774365,
+        "needsReview": false
+      },
+      "merchantName": {
+        "value": "Local Store",
+        "confidence": 0.9129190470708227,
+        "needsReview": false
+      },
+      "merchantAddress": {
+        "value": "456 Main St, City, State 12345",
+        "confidence": 0.6916822572327749,
+        "needsReview": true
+      },
+      "totalAmount": {
+        "value": 66,
+        "confidence": 0.9668774815511725,
+        "needsReview": false
+      },
+      "paymentMethod": {
+        "value": "Credit Card",
+        "confidence": 0.883647100886962,
+        "needsReview": false
+      },
+      "items": [
+        {
+          "description": {
+            "value": "Product A",
+            "confidence": 0.953079447056207,
+            "needsReview": false
+          },
+          "quantity": {
+            "value": 2,
+            "confidence": 0.7594997537938086,
+            "needsReview": false
+          },
+          "price": {
+            "value": 25.99,
+            "confidence": 0.739560955715841,
+            "needsReview": true
+          }
+        },
+        {
+          "description": {
+            "value": "Product B",
+            "confidence": 0.6126511428991814,
+            "needsReview": true
+          },
+          "quantity": {
+            "value": 1,
+            "confidence": 0.9673067704345711,
+            "needsReview": false
+          },
+          "price": {
+            "value": 49.99,
+            "confidence": 0.8892817971354194,
+            "needsReview": false
+          }
+        }
+      ]
+    },
+    "overallConfidence": 0.8449890863384099,
+    "lowConfidenceFields": [
+      "merchantAddress",
+      "items[0].price",
+      "items[1].description"
+    ],
+    "extractedAt": "2026-02-05T07:23:34.733Z",
+    "processingTimeMs": 2895,
+    "metadata": {
+      "modelVersion": "v1.0.0-simulated",
+      "ocrEngine": "tesseract-simulated"
+    }
+  },
+  {
+    "id": "ext-3f55a3eb-0721-4f55-aa80-f7456a76562f",
+    "documentId": "3f55a3eb-0721-4f55-aa80-f7456a76562f",
+    "documentType": "RESUME",
+    "fields": {
+      "candidateInfo": {
+        "name": {
+          "value": "John Doe",
+          "confidence": 0.908579402404061,
+          "needsReview": false
+        },
+        "email": {
+          "value": "john.doe@email.com",
+          "confidence": 0.9433284095320845,
+          "needsReview": false
+        },
+        "phone": {
+          "value": "+1 (555) 123-4567",
+          "confidence": 0.8661231824618754,
+          "needsReview": false
+        },
+        "address": {
+          "value": "123 Tech Blvd, San Francisco, CA",
+          "confidence": 0.895849278700992,
+          "needsReview": false
+        }
+      },
+      "education": [
+        {
+          "institution": {
+            "value": "University of Technology",
+            "confidence": 0.9605533145635297,
+            "needsReview": false
+          },
+          "degree": {
+            "value": "B.S. Computer Science",
+            "confidence": 0.72718472728916,
+            "needsReview": true
+          },
+          "year": {
+            "value": "2018",
+            "confidence": 0.8212905864555762,
+            "needsReview": false
+          }
+        }
+      ],
+      "workExperience": [
+        {
+          "company": {
+            "value": "Tech Solutions Inc.",
+            "confidence": 0.9608224739360601,
+            "needsReview": false
+          },
+          "role": {
+            "value": "Senior Developer",
+            "confidence": 0.9279789033546082,
+            "needsReview": false
+          },
+          "duration": {
+            "value": "2020 - Present",
+            "confidence": 0.9768470273587343,
+            "needsReview": false
+          },
+          "description": {
+            "value": "Led development of cloud-native applications.",
+            "confidence": 0.8466723239004585,
+            "needsReview": false
+          }
+        }
+      ],
+      "skills": [
+        {
+          "name": {
+            "value": "TypeScript",
+            "confidence": 0.8718806602240482,
+            "needsReview": false
+          },
+          "proficiency": {
+            "value": "Expert",
+            "confidence": 0.8989607471117265,
+            "needsReview": false
+          }
+        }
+      ]
+    },
+    "overallConfidence": 0.8927746951763781,
+    "lowConfidenceFields": [
+      "education[0].degree"
+    ],
+    "extractedAt": "2026-02-09T11:56:33.670Z",
+    "processingTimeMs": 348,
+    "metadata": {
+      "modelVersion": "v1.0.0-simulated",
+      "ocrEngine": "tesseract-simulated"
+    }
+  },
+  {
+    "id": "ext-5b0c53c9-5c91-429c-b143-7b1ce736afe7",
+    "documentId": "5b0c53c9-5c91-429c-b143-7b1ce736afe7",
+    "documentType": "CONTRACT",
+    "fields": {
+      "contractNumber": {
+        "value": "CTR-76222",
+        "confidence": 0.9293300053092712,
+        "needsReview": false
+      },
+      "contractDate": {
+        "value": "2026-02-09",
+        "confidence": 0.9249240254387553,
+        "needsReview": false
+      },
+      "effectiveDate": {
+        "value": "2026-02-09",
+        "confidence": 0.7629248058818221,
+        "needsReview": false
+      },
+      "expirationDate": {
+        "value": "2027-02-09",
+        "confidence": 0.6396038700937616,
+        "needsReview": true
+      },
+      "partyA": {
+        "value": "Company A Inc.",
+        "confidence": 0.6415866472456415,
+        "needsReview": true
+      },
+      "partyB": {
+        "value": "Company B LLC",
+        "confidence": 0.8968824601860984,
+        "needsReview": false
+      },
+      "contractValue": {
+        "value": 89043,
+        "confidence": 0.8690257980226226,
+        "needsReview": false
+      },
+      "terms": {
+        "value": "Standard terms and conditions apply",
+        "confidence": 0.4688048568666358,
+        "needsReview": true
+      }
+    },
+    "overallConfidence": 0.7666353086305762,
+    "lowConfidenceFields": [
+      "expirationDate",
+      "partyA",
+      "terms"
+    ],
+    "extractedAt": "2026-02-09T12:02:14.378Z",
+    "processingTimeMs": 295,
+    "metadata": {
+      "modelVersion": "v1.0.0-simulated",
+      "ocrEngine": "tesseract-simulated"
+    }
+  },
+  {
+    "id": "ext-5c6d6a03-de51-41e3-8aa7-45a838fdde7c",
+    "documentId": "5c6d6a03-de51-41e3-8aa7-45a838fdde7c",
+    "documentType": "REPORT",
+    "fields": {
+      "title": {
+        "value": "Q1 2026 Financial Performance Report",
+        "confidence": 0.8848899680257181,
+        "needsReview": false
+      },
+      "author": {
+        "value": "Jane Smith, CFO",
+        "confidence": 0.9570033947695618,
+        "needsReview": false
+      },
+      "date": {
+        "value": "2026-04-15",
+        "confidence": 0.5890816762614361,
+        "needsReview": true
+      },
+      "summary": {
+        "value": "The company exceeded revenue targets by 15% in Q1.",
+        "confidence": 0.865021771269593,
+        "needsReview": false
+      },
+      "keyMetrics": [
+        {
+          "metric": {
+            "value": "Revenue",
+            "confidence": 0.9048723611866611,
+            "needsReview": false
+          },
+          "value": {
+            "value": "$5.2M",
+            "confidence": 0.9509192968312015,
+            "needsReview": false
+          }
+        }
+      ],
+      "findings": [
+        {
+          "item": {
+            "value": "Market Expansion",
+            "confidence": 0.9160268722681048,
+            "needsReview": false
+          },
+          "description": {
+            "value": "New product line is gaining traction in Asia.",
+            "confidence": 0.6506893550710495,
+            "needsReview": true
+          }
+        }
+      ],
+      "recommendations": [
+        {
+          "item": {
+            "value": "Increase R&D Budget",
+            "confidence": 0.9430273150718245,
+            "needsReview": false
+          },
+          "priority": {
+            "value": "High",
+            "confidence": 0.6448848460590861,
+            "needsReview": true
+          }
+        }
+      ]
+    },
+    "overallConfidence": 0.8306416856814236,
+    "lowConfidenceFields": [
+      "date",
+      "findings[0].description",
+      "recommendations[0].priority"
+    ],
+    "extractedAt": "2026-02-09T12:34:04.109Z",
+    "processingTimeMs": 557,
+    "metadata": {
+      "modelVersion": "v1.0.0-simulated",
+      "ocrEngine": "tesseract-simulated"
+    }
+  },
+  {
+    "id": "ext-e00688b7-259d-4aa2-8257-b06dcd7148c9",
+    "documentId": "e00688b7-259d-4aa2-8257-b06dcd7148c9",
+    "documentType": "REPORT",
+    "fields": {
+      "title": {
+        "value": "Q1 2026 Financial Performance Report",
+        "confidence": 0.881502258083456,
+        "needsReview": false
+      },
+      "author": {
+        "value": "Jane Smith, CFO",
+        "confidence": 0.720615165896475,
+        "needsReview": true
+      },
+      "date": {
+        "value": "2026-04-15",
+        "confidence": 0.9395091590043816,
+        "needsReview": false
+      },
+      "summary": {
+        "value": "The company exceeded revenue targets by 15% in Q1.",
+        "confidence": 0.7248967676751176,
+        "needsReview": true
+      },
+      "keyMetrics": [
+        {
+          "metric": {
+            "value": "Revenue",
+            "confidence": 0.726648278253986,
+            "needsReview": true
+          },
+          "value": {
+            "value": "$5.2M",
+            "confidence": 0.9090230693206528,
+            "needsReview": false
+          }
+        }
+      ],
+      "findings": [
+        {
+          "item": {
+            "value": "Market Expansion",
+            "confidence": 0.8991162832663433,
+            "needsReview": false
+          },
+          "description": {
+            "value": "New product line is gaining traction in Asia.",
+            "confidence": 0.8766371173725778,
+            "needsReview": false
+          }
+        }
+      ],
+      "recommendations": [
+        {
+          "item": {
+            "value": "Increase R&D Budget",
+            "confidence": 0.7497721694722043,
+            "needsReview": true
+          },
+          "priority": {
+            "value": "High",
+            "confidence": 0.7769954751090048,
+            "needsReview": false
+          }
+        }
+      ]
+    },
+    "overallConfidence": 0.8204715743454198,
+    "lowConfidenceFields": [
+      "author",
+      "summary",
+      "keyMetrics[0].metric",
+      "recommendations[0].item"
+    ],
+    "extractedAt": "2026-02-09T12:34:50.851Z",
+    "processingTimeMs": 510,
+    "metadata": {
+      "modelVersion": "v1.0.0-simulated",
+      "ocrEngine": "tesseract-simulated"
+    }
+  },
+  {
+    "id": "ext-b3d351b8-13da-4eb4-a8b8-bd2a3806f41d",
+    "documentId": "b3d351b8-13da-4eb4-a8b8-bd2a3806f41d",
+    "documentType": "RESUME",
+    "fields": {
+      "candidateInfo": {
+        "name": {
+          "value": "John Doe",
+          "confidence": 0.8890301570606232,
+          "needsReview": false
+        },
+        "email": {
+          "value": "john.doe@email.com",
+          "confidence": 0.8815544544501805,
+          "needsReview": false
+        },
+        "phone": {
+          "value": "+1 (555) 123-4567",
+          "confidence": 0.8526035774428988,
+          "needsReview": false
+        },
+        "address": {
+          "value": "123 Tech Blvd, San Francisco, CA",
+          "confidence": 0.6670639008345617,
+          "needsReview": true
+        }
+      },
+      "education": [
+        {
+          "institution": {
+            "value": "University of Technology",
+            "confidence": 0.5841081553129488,
+            "needsReview": true
+          },
+          "degree": {
+            "value": "B.S. Computer Science",
+            "confidence": 0.8806994409458231,
+            "needsReview": false
+          },
+          "year": {
+            "value": "2018",
+            "confidence": 0.8933044725831081,
+            "needsReview": false
+          }
+        }
+      ],
+      "workExperience": [
+        {
+          "company": {
+            "value": "Tech Solutions Inc.",
+            "confidence": 0.5753157084653664,
+            "needsReview": true
+          },
+          "role": {
+            "value": "Senior Developer",
+            "confidence": 0.846864589861755,
+            "needsReview": false
+          },
+          "duration": {
+            "value": "2020 - Present",
+            "confidence": 0.9479071319997762,
+            "needsReview": false
+          },
+          "description": {
+            "value": "Led development of cloud-native applications.",
+            "confidence": 0.6476443726012324,
+            "needsReview": true
+          }
+        }
+      ],
+      "skills": [
+        {
+          "name": {
+            "value": "TypeScript",
+            "confidence": 0.9458387315766945,
+            "needsReview": false
+          },
+          "proficiency": {
+            "value": "Expert",
+            "confidence": 0.9380377077578935,
+            "needsReview": false
+          }
+        }
+      ]
+    },
+    "overallConfidence": 0.8115363385302202,
+    "lowConfidenceFields": [
+      "candidateInfo.address",
+      "education[0].institution",
+      "workExperience[0].company",
+      "workExperience[0].description"
+    ],
+    "extractedAt": "2026-02-09T12:36:58.122Z",
+    "processingTimeMs": 727,
+    "metadata": {
+      "modelVersion": "v1.0.0-simulated",
+      "ocrEngine": "tesseract-simulated"
+    }
+  },
+  {
+    "id": "ext-55d660e6-fa57-4acc-b1fd-41c74050e48c",
+    "documentId": "55d660e6-fa57-4acc-b1fd-41c74050e48c",
+    "documentType": "INVOICE",
+    "fields": {
+      "invoiceNumber": {
+        "value": "INV-16692",
+        "confidence": 0.8922209832625507,
+        "needsReview": false
+      },
+      "invoiceDate": {
+        "value": "2026-02-09",
+        "confidence": 0.9477307538202978,
+        "needsReview": false
+      },
+      "dueDate": {
+        "value": "2026-03-11",
+        "confidence": 0.8028620826975017,
+        "needsReview": false
+      },
+      "vendorName": {
+        "value": "Acme Corporation",
+        "confidence": 0.6575017827685999,
+        "needsReview": true
+      },
+      "vendorAddress": {
+        "value": "123 Business St, City, State 12345",
+        "confidence": 0.8977513446564995,
+        "needsReview": false
+      },
+      "totalAmount": {
+        "value": 2510,
+        "confidence": 0.8621472749281066,
+        "needsReview": false
+      },
+      "taxAmount": {
+        "value": 686,
+        "confidence": 0.802059526881119,
+        "needsReview": false
+      },
+      "currency": {
+        "value": "USD",
+        "confidence": 0.747557251693382,
+        "needsReview": true
+      },
+      "lineItems": [
+        {
+          "description": {
+            "value": "Professional Services",
+            "confidence": 0.8690820125649259,
+            "needsReview": false
+          },
+          "quantity": {
+            "value": 1,
+            "confidence": 0.7458458668075145,
+            "needsReview": true
+          },
+          "unitPrice": {
+            "value": 5000,
+            "confidence": 0.9607083250603642,
+            "needsReview": false
+          },
+          "amount": {
+            "value": 5000,
+            "confidence": 0.816574665307539,
+            "needsReview": false
+          }
+        }
+      ]
+    },
+    "overallConfidence": 0.8335034892040335,
+    "lowConfidenceFields": [
+      "vendorName",
+      "currency",
+      "lineItems[0].quantity"
+    ],
+    "extractedAt": "2026-02-09T12:56:41.446Z",
+    "processingTimeMs": 486,
+    "metadata": {
+      "modelVersion": "v1.0.0-simulated",
+      "ocrEngine": "tesseract-simulated"
+    }
+  },
+  {
+    "id": "ext-23fc51e6-1481-41a3-94b8-3e080e23868a",
+    "documentId": "23fc51e6-1481-41a3-94b8-3e080e23868a",
+    "documentType": "RECEIPT",
+    "fields": {
+      "receiptNumber": {
+        "value": "RCP-79176",
+        "confidence": 0.835226528062913,
+        "needsReview": false
+      },
+      "receiptDate": {
+        "value": "2026-02-09",
+        "confidence": 0.9449935596761834,
+        "needsReview": false
+      },
+      "merchantName": {
+        "value": "Local Store",
+        "confidence": 0.7497443758462978,
+        "needsReview": true
+      },
+      "merchantAddress": {
+        "value": "456 Main St, City, State 12345",
+        "confidence": 0.6467643757298461,
+        "needsReview": true
+      },
+      "totalAmount": {
+        "value": 344,
+        "confidence": 0.7729229406205547,
+        "needsReview": false
+      },
+      "paymentMethod": {
+        "value": "Credit Card",
+        "confidence": 0.7597702683225205,
+        "needsReview": false
+      },
+      "items": [
+        {
+          "description": {
+            "value": "Product A",
+            "confidence": 0.730539659533716,
+            "needsReview": true
+          },
+          "quantity": {
+            "value": 2,
+            "confidence": 0.9005384427157881,
+            "needsReview": false
+          },
+          "price": {
+            "value": 25.99,
+            "confidence": 0.8947107380235767,
+            "needsReview": false
+          }
+        }
+      ]
+    },
+    "overallConfidence": 0.803912320947933,
+    "lowConfidenceFields": [
+      "merchantName",
+      "merchantAddress",
+      "items[0].description"
+    ],
+    "extractedAt": "2026-02-09T12:57:44.141Z",
+    "processingTimeMs": 526,
+    "metadata": {
+      "modelVersion": "v1.0.0-simulated",
+      "ocrEngine": "tesseract-simulated"
+    }
+  },
+  {
+    "id": "ext-c4f13b87-a759-40ee-98cb-04986362e4eb",
+    "documentId": "c4f13b87-a759-40ee-98cb-04986362e4eb",
+    "documentType": "INVOICE",
+    "fields": {
+      "invoiceNumber": {
+        "value": "INV-78462",
+        "confidence": 0.7167826902819883,
+        "needsReview": true
+      },
+      "invoiceDate": {
+        "value": "2026-02-09",
+        "confidence": 0.9141584453422694,
+        "needsReview": false
+      },
+      "dueDate": {
+        "value": "2026-03-11",
+        "confidence": 0.6601940754102554,
+        "needsReview": true
+      },
+      "vendorName": {
+        "value": "Acme Corporation",
+        "confidence": 0.7840197214825677,
+        "needsReview": false
+      },
+      "vendorAddress": {
+        "value": "123 Business St, City, State 12345",
+        "confidence": 0.7248869257236356,
+        "needsReview": true
+      },
+      "totalAmount": {
+        "value": 8324,
+        "confidence": 0.9335177079415361,
+        "needsReview": false
+      },
+      "taxAmount": {
+        "value": 634,
+        "confidence": 0.6438977320716989,
+        "needsReview": true
+      },
+      "currency": {
+        "value": "USD",
+        "confidence": 0.8532926171568453,
+        "needsReview": false
+      },
+      "lineItems": [
+        {
+          "description": {
+            "value": "Professional Services",
+            "confidence": 0.9141528280076584,
+            "needsReview": false
+          },
+          "quantity": {
+            "value": 1,
+            "confidence": 0.9644264170051042,
+            "needsReview": false
+          },
+          "unitPrice": {
+            "value": 5000,
+            "confidence": 0.8670452662666125,
+            "needsReview": false
+          },
+          "amount": {
+            "value": 5000,
+            "confidence": 0.7813050935160439,
+            "needsReview": false
+          }
+        }
+      ]
+    },
+    "overallConfidence": 0.8131399600171848,
+    "lowConfidenceFields": [
+      "invoiceNumber",
+      "dueDate",
+      "vendorAddress",
+      "taxAmount"
+    ],
+    "extractedAt": "2026-02-09T12:58:05.460Z",
+    "processingTimeMs": 557,
+    "metadata": {
+      "modelVersion": "v1.0.0-simulated",
+      "ocrEngine": "tesseract-simulated"
+    }
+  },
+  {
+    "id": "ext-a886d671-9de2-498e-a9ea-438fc41a6429",
+    "documentId": "a886d671-9de2-498e-a9ea-438fc41a6429",
+    "documentType": "INVOICE",
+    "fields": {
+      "invoiceNumber": {
+        "value": "INV-49471",
+        "confidence": 0.5710441075148924,
+        "needsReview": true
+      },
+      "invoiceDate": {
+        "value": "2026-02-09",
+        "confidence": 0.5288565524379328,
+        "needsReview": true
+      },
+      "dueDate": {
+        "value": "2026-03-11",
+        "confidence": 0.6784696556416289,
+        "needsReview": true
+      },
+      "vendorName": {
+        "value": "Acme Corporation",
+        "confidence": 0.918871707783007,
+        "needsReview": false
+      },
+      "vendorAddress": {
+        "value": "123 Business St, City, State 12345",
+        "confidence": 0.8423117411888588,
+        "needsReview": false
+      },
+      "totalAmount": {
+        "value": 9044,
+        "confidence": 0.7581760461262165,
+        "needsReview": false
+      },
+      "taxAmount": {
+        "value": 380,
+        "confidence": 0.8528402948491741,
+        "needsReview": false
+      },
+      "currency": {
+        "value": "USD",
+        "confidence": 0.9649751381468944,
+        "needsReview": false
+      },
+      "lineItems": [
+        {
+          "description": {
+            "value": "Professional Services",
+            "confidence": 0.9343378975292915,
+            "needsReview": false
+          },
+          "quantity": {
+            "value": 1,
+            "confidence": 0.9312062516487556,
+            "needsReview": false
+          },
+          "unitPrice": {
+            "value": 5000,
+            "confidence": 0.9629579703608462,
+            "needsReview": false
+          },
+          "amount": {
+            "value": 5000,
+            "confidence": 0.8597035899879819,
+            "needsReview": false
+          }
+        }
+      ]
+    },
+    "overallConfidence": 0.81697924610129,
+    "lowConfidenceFields": [
+      "invoiceNumber",
+      "invoiceDate",
+      "dueDate"
+    ],
+    "extractedAt": "2026-02-09T13:27:13.782Z",
+    "processingTimeMs": 579,
+    "metadata": {
+      "modelVersion": "v1.0.0-simulated",
+      "ocrEngine": "tesseract-simulated"
+    }
+  },
+  {
+    "id": "ext-c78bef9d-4803-496d-b7d8-8d202157e20f",
+    "documentId": "c78bef9d-4803-496d-b7d8-8d202157e20f",
+    "documentType": "RESUME",
+    "fields": {
+      "candidateInfo": {
+        "name": {
+          "value": "John Doe",
+          "confidence": 0.8583061778779572,
+          "needsReview": false
+        },
+        "email": {
+          "value": "john.doe@email.com",
+          "confidence": 0.7994472869018191,
+          "needsReview": false
+        },
+        "phone": {
+          "value": "+1 (555) 123-4567",
+          "confidence": 0.8926831185479395,
+          "needsReview": false
+        },
+        "address": {
+          "value": "123 Tech Blvd, San Francisco, CA",
+          "confidence": 0.6690450116052659,
+          "needsReview": true
+        }
+      },
+      "education": [
+        {
+          "institution": {
+            "value": "University of Technology",
+            "confidence": 0.8989553551890984,
+            "needsReview": false
+          },
+          "degree": {
+            "value": "B.S. Computer Science",
+            "confidence": 0.9233584934698236,
+            "needsReview": false
+          },
+          "year": {
+            "value": "2018",
+            "confidence": 0.9369488359369086,
+            "needsReview": false
+          }
+        }
+      ],
+      "workExperience": [
+        {
+          "company": {
+            "value": "Tech Solutions Inc.",
+            "confidence": 0.9451410105288256,
+            "needsReview": false
+          },
+          "role": {
+            "value": "Senior Developer",
+            "confidence": 0.7413899404124042,
+            "needsReview": true
+          },
+          "duration": {
+            "value": "2020 - Present",
+            "confidence": 0.8577401717642577,
+            "needsReview": false
+          },
+          "description": {
+            "value": "Led development of cloud-native applications.",
+            "confidence": 0.7915298146612856,
+            "needsReview": false
+          }
+        }
+      ],
+      "skills": [
+        {
+          "name": {
+            "value": "TypeScript",
+            "confidence": 0.7750100957608461,
+            "needsReview": false
+          },
+          "proficiency": {
+            "value": "Expert",
+            "confidence": 0.9319137227328982,
+            "needsReview": false
+          }
+        }
+      ]
+    },
+    "overallConfidence": 0.8478053104145636,
+    "lowConfidenceFields": [
+      "candidateInfo.address",
+      "workExperience[0].role"
+    ],
+    "extractedAt": "2026-02-09T13:44:02.100Z",
+    "processingTimeMs": 429,
+    "metadata": {
+      "modelVersion": "v1.0.0-simulated",
+      "ocrEngine": "tesseract-simulated"
+    }
+  }
+]
